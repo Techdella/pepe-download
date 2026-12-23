@@ -2,7 +2,7 @@
 
 Church media and projection, all in one place: hymns in Yoruba and English, the KJV Bible, service programs, the projector, a stage screen and a livestream lower-third. Works offline.
 
-**[Download the latest version for Windows](https://github.com/Techdella/pepe-download/releases/latest/download/Pepe-Setup.exe)** · [Website](https://orbital-wheat-cod-46.hostingersite.com)
+**[Download the latest version for Windows](https://github.com/Techdella/pepe-download/releases/latest)** · [Website](https://orbital-wheat-cod-46.hostingersite.com)
 
 ## Install
 
